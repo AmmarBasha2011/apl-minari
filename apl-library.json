@@ -1,20 +1,20 @@
 {
-  "name": "minari",
-  "package": "minari",
-  "version": "1.0.0",
-  "title": "مكتبة minari للغة APL",
-  "description": "مكتبة minari للغة APL. كلمات عربية للغة APL تلف حزمة minari.",
-  "entry": "minari_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "minari"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "minari"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-minari"
+ "name": "minari",
+ "package": "minari",
+ "version": "1.0.0",
+ "title": "مكتبة minari للغة APL",
+ "description": "صيغة موحّدة لمجموعات التعلّم المعزّز دون اتصال بأسماء عربية: جمع البيانات وإضافتها.",
+ "entry": "minari_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "minari"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "minari"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-minari"
 }
